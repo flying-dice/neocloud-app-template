@@ -22,4 +22,4 @@ Use `neocloud deploy app --url "$NEOCLOUD_URL" --grant-declared` against a scrat
 
 Push a new `vX.Y.Z` tag. GitHub Actions runs the checks and publishes `<app>-X.Y.Z.tar.gz` using its repository token. A tag such as `v0.1.0-rc.1` publishes a prerelease.
 
-In NeoCloud, choose **Projects → Add from releases**, select **GitHub**, enter your repository and set the asset pattern to `<app>-*.tar.gz`. A public repository can be installed without a token. For a private repository, give NeoCloud a token with read access to its contents. Accept the app's declared modules on first install.
+In NeoCloud, choose **Projects → Add from releases**, select **GitHub**, enter your repository and set the asset pattern to `<app>-*.tar.gz`. NeoCloud can read public repositories anonymously within GitHub’s rate limit. A token with read access to repository contents raises that limit. For a private repository, give NeoCloud a token with read access to its contents. Accept the app's declared modules on first install.
